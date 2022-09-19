@@ -1,0 +1,8 @@
+
+Welcome to the software wiki
+![voting](https://user-images.githubusercontent.com/113225413/190971015-bc2c62f5-46ed-4f91-9390-91cd711b8d89.jpeg)
+![library](https://user-images.githubusercontent.com/113225413/190971023-c53b3d5c-3ad6-468a-8cda-9ba6584f7034.jpeg)
+![online shopping](https://user-images.githubusercontent.com/113225413/190971041-6323f61c-3484-43f2-8cf5-4165e085d80f.jpeg)
+![online resevration](https://user-images.githubusercontent.com/113225413/190971074-ec1116bc-e8b2-40b6-8b9e-cdd0d06a9a14.jpeg)
+![hospital](https://user-images.githubusercontent.com/113225413/190973382-3b71bc15-b65e-415e-bdaf-b25f702afffa.jpeg)
+
