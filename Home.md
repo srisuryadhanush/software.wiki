@@ -1,4 +1,7 @@
 
+![class diagram online reversation](https://user-images.githubusercontent.com/113225413/191218579-c4c85f5f-cdaa-448e-8309-4caefb4ef51b.png)
+![activity diadram voting](https://user-images.githubusercontent.com/113225413/191219069-e0162ee4-24e4-4035-962f-30510c5f5f93.png)
+
 ![online shopping](https://user-images.githubusercontent.com/113225413/191212267-5e462b0e-8020-4707-954b-b2cca406d381.png)
 
 ![library management](https://user-images.githubusercontent.com/113225413/191203141-57f03955-d836-4385-ab78-5b9c60e79c2f.png)
