@@ -1,4 +1,7 @@
 
+![online airline using class diagram](https://user-images.githubusercontent.com/113225413/191178027-b5b51489-bfd9-415c-ac15-28fbc55948e7.png)
+![online voter](https://user-images.githubusercontent.com/113225413/191181680-9da76b11-eef3-4547-8924-e8d01ccdd58c.jpeg)
+
 Welcome to the software wiki
 ![voting](https://user-images.githubusercontent.com/113225413/190971015-bc2c62f5-46ed-4f91-9390-91cd711b8d89.jpeg)
 ![library](https://user-images.githubusercontent.com/113225413/190971023-c53b3d5c-3ad6-468a-8cda-9ba6584f7034.jpeg)
