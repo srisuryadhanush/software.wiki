@@ -1,3 +1,6 @@
+cyclomatic complexity
+![cyclomatic complexity](https://user-images.githubusercontent.com/113225413/191668013-a46f9426-adb5-47a2-aff9-bff6c6abb070.png)
+
 fibonacci
 ![fibonacci](https://user-images.githubusercontent.com/113225413/191667577-b9030ee7-57a2-472d-ab5c-574d666a214b.png)
 
