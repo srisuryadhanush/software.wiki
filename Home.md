@@ -1,3 +1,6 @@
+length of string
+![length of string 1](https://user-images.githubusercontent.com/113225413/191689209-e26d52ba-3dba-4e19-8fc2-eb28e6a21ec3.png)
+
 cyclomatic complexity
 ![cyclomatic complexity](https://user-images.githubusercontent.com/113225413/191668013-a46f9426-adb5-47a2-aff9-bff6c6abb070.png)
 
