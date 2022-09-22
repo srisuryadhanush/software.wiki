@@ -1,3 +1,6 @@
+prime or not
+![prime or not](https://user-images.githubusercontent.com/113225413/191706643-a6bc8f5f-87c4-4b09-9bb6-9315e6ff4871.png)
+
 remainder
 ![remainder](https://user-images.githubusercontent.com/113225413/191706295-f3c26c63-ba74-4175-9f50-e91070b6bc02.png)
 
