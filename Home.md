@@ -1,8 +1,11 @@
+swap two characters
+![swap char](https://user-images.githubusercontent.com/113225413/191658295-065fc827-b517-4c51-b2d9-1edc32feee9e.png)
+
 largest number
 ![largest number in raptor](https://user-images.githubusercontent.com/113225413/191655811-009258e8-5a94-48a9-b807-41739dbcf635.png)
-
+palindrome
 ![palindrom raptor](https://user-images.githubusercontent.com/113225413/191425412-dc6546c1-6130-4c74-a166-c1244e48a921.png)
-
+hospital management activity
 ![hospital management](https://user-images.githubusercontent.com/113225413/191418314-bda1fe0a-ca96-4ca9-9b7e-a4e4b0cc7876.png)
 
 ![library](https://user-images.githubusercontent.com/113225413/191414782-e50db08d-605d-424e-a772-47363fb38b22.png)
