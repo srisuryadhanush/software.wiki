@@ -1,3 +1,6 @@
+airline usecase diagram
+![airline case diagram](https://user-images.githubusercontent.com/113225413/191707092-f9b67c96-7450-4ea1-a5cf-af0fdc0ed61f.jpeg)
+
 prime or not
 ![prime or not](https://user-images.githubusercontent.com/113225413/191706643-a6bc8f5f-87c4-4b09-9bb6-9315e6ff4871.png)
 
