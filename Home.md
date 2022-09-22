@@ -1,3 +1,6 @@
+remainder
+![remainder](https://user-images.githubusercontent.com/113225413/191706295-f3c26c63-ba74-4175-9f50-e91070b6bc02.png)
+
 length of string
 ![length of string 1](https://user-images.githubusercontent.com/113225413/191689209-e26d52ba-3dba-4e19-8fc2-eb28e6a21ec3.png)
 
