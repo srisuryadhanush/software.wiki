@@ -1,3 +1,6 @@
+fibonacci
+![fibonacci](https://user-images.githubusercontent.com/113225413/191667577-b9030ee7-57a2-472d-ab5c-574d666a214b.png)
+
 swap two characters
 ![swap char](https://user-images.githubusercontent.com/113225413/191658295-065fc827-b517-4c51-b2d9-1edc32feee9e.png)
 
